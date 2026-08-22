@@ -1,0 +1,23 @@
+{
+  "name": "barbariska-theme",
+  "displayName": "barbariska-theme",
+  "description": "awesome theme",
+  "version": "0.0.1",
+  "author": "Aleh Belski <alehbelski.dev@gmail.com>",
+  "publisher": "alehbelski",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Barbariska Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/barbariska-theme.json"
+      }
+    ]
+  }
+}
