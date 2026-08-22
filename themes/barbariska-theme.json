@@ -180,8 +180,7 @@
 				"constant.character"
 			],
 			"settings": {
-				"foreground": "#ff6b00",
-				"fontStyle": "bold"
+				"foreground": "#ff6b00"
 			}
 		},
 		{
@@ -191,13 +190,27 @@
 				"keyword.operator"
 			],
 			"settings": {
-				"foreground": "#ff6b00",
-				"fontStyle": "bold"
+				"foreground": "#ff6b00"
 			}
 		},
 		{
 			"scope": [
-				"storage.type",
+				"storage.type"
+			],
+			"settings": {
+				"foreground": "#ff6b00"
+			}
+		},
+		{
+			"scope": [
+				"entity.name.type.module"
+			],
+			"settings": {
+				"foreground": "#a1aab8"
+			}
+		},
+		{
+			"scope": [
 				"support.type",
 				"entity.name.type"
 			],
@@ -212,8 +225,7 @@
 				"entity.name.method"
 			],
 			"settings": {
-				"foreground": "#b5c2d8",
-				"fontStyle": "bold"
+				"foreground": "#b5c2d8"
 			}
 		},
 		{
@@ -249,8 +261,7 @@
 				"variable.other.constant"
 			],
 			"settings": {
-				"foreground": "#ff8c3a",
-				"fontStyle": "bold"
+				"foreground": "#ff8c3a"
 			}
 		},
 		{
@@ -285,22 +296,19 @@
 				"support.constant"
 			],
 			"settings": {
-				"foreground": "#ff6b00",
-				"fontStyle": "bold"
+				"foreground": "#ff6b00"
 			}
 		}
 	],
 	"semanticTokenColors": {
 		"function.declaration": {
-			"foreground": "#b5c2d8",
-			"fontStyle": "bold"
+			"foreground": "#b5c2d8"
 		},
 		"function": {
 			"foreground": "#1dfcf0"
 		},
 		"method.declaration": {
-			"foreground": "#b5c2d8",
-			"fontStyle": "bold"
+			"foreground": "#b5c2d8"
 		},
 		"method": {
 			"foreground": "#1dfcf0"
@@ -335,12 +343,10 @@
 			"foreground": "#dcdcdc"
 		},
 		"constant": {
-			"foreground": "#ff8c3a",
-			"fontStyle": "bold"
+			"foreground": "#ff8c3a"
 		},
 		"keyword": {
-			"foreground": "#ff6b00",
-			"fontStyle": "bold"
+			"foreground": "#ff6b00"
 		},
 		"operator": {
 			"foreground": "#ff6b00"
@@ -354,12 +360,10 @@
 			"fontStyle": "italic"
 		},
 		"number": {
-			"foreground": "#ff6b00",
-			"fontStyle": "bold"
+			"foreground": "#ff6b00"
 		},
 		"boolean": {
-			"foreground": "#ff6b00",
-			"fontStyle": "bold"
+			"foreground": "#ff6b00"
 		}
 	}
 }
