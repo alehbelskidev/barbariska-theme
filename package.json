@@ -5,6 +5,9 @@
   "version": "0.0.1",
   "author": "Aleh Belski <alehbelski.dev@gmail.com>",
   "publisher": "alehbelski",
+  "repository": {
+    "url": "git@github.com:alehbelskidev/barbariska-theme.git"
+  },
   "engines": {
     "vscode": "^1.85.0"
   },
